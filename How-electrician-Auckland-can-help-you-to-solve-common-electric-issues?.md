@@ -12,14 +12,14 @@ Then again, if your lights are excessively faint, that could mean your electrica
 
 Whether you’re a homeowner or a small business owner when it comes to electrical services, your best option will be an expert electrician Auckland. 
 
-[Advanced Electrical services](https://advancedelectricalservices.co.nz/) provide a wide range of electrical jobs for home or small business:
+[**Advanced Electrical services**](https://advancedelectricalservices.co.nz/) provide a wide range of electrical jobs for home or small business:
 
-• Upgrade or Repair Electrical Panels
-• Perform General Electrical Upgrades
-• Install Interior &amp; Exterior Lighting
-• Upgrade Your residential or commercial place to Code Standards
-• Provide Expert Rewiring Services
-• Perform Solar Panel Installation & Maintenance
-• Whole House Surge Protection
+* Upgrade or Repair Electrical Panels
+* Perform General Electrical Upgrades
+* Install Interior &amp; Exterior Lighting
+* Upgrade Your residential or commercial place to Code Standards
+* Provide Expert Rewiring Services
+* Perform Solar Panel Installation & Maintenance
+* Whole House Surge Protection
 
 We are skilled craftsmen who can help you with the electrical job done timely and within your budget. Call us today to discuss your electrical service requirements!
