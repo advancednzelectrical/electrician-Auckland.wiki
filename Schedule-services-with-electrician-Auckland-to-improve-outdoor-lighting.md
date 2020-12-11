@@ -9,9 +9,10 @@ There are two ways to understand outdoor lighting. One is, as you are probably t
 <b>Improving Aesthetics Through Outdoor Lighting in Auckland</b>
 
 Want to use outdoor lighting to add charm to your space? It's a brilliant idea! Lighting is excellent as you can easily deploy them anywhere in outdoor design, They play a crucial role to highlight the area, space so that you can enjoy sitting in that area with your loved ones. 
-⦁ You can make use of accent lighting to highlight the space you love the most. Accent lights include pendant lights, lamps, and other uplighting that can make your landscape visible and striking in the evening hours.
 
-⦁ Path and drive lighting is another suggestion that you can go for. It makes your home feel welcoming. You can make use of these lights in your pathways or driveways to avoid darkness in the yard. Besides, it will make your home look more appealing. 
+* You can make use of accent lighting to highlight the space you love the most. Accent lights include pendant lights, lamps, and other uplighting that can make your landscape visible and striking in the evening hours.
+
+* Path and drive lighting is another suggestion that you can go for. It makes your home feel welcoming. You can make use of these lights in your pathways or driveways to avoid darkness in the yard. Besides, it will make your home look more appealing. 
 
 <b>Hire electrician Auckland for superior outdoor lighting solutions</b>
 
